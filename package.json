@@ -1,0 +1,8 @@
+{
+  "name": "myr-livechat-serveur",
+  "version": "1.0.0",
+  "description": "Serveur relais pour MYR LiveChat",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
